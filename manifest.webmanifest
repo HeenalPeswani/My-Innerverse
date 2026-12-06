@@ -1,0 +1,9 @@
+{
+  "name": "My Innerverse",
+  "short_name": "Innerverse",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff6f8",
+  "theme_color": "#fff4f7",
+  "description": "A private, personal journal."
+}
